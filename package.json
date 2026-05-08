@@ -1,0 +1,26 @@
+{
+  "name": "trading-intelligence-system",
+  "version": "1.0.0",
+  "description": "A real-time multi-asset trading intelligence system for Termux",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "trading",
+    "crypto",
+    "stocks",
+    "forex",
+    "indicators",
+    "signals",
+    "termux"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "ccxt": "^4.5.52",
+    "chalk": "^4.1.2",
+    "yahoo-finance2": "^3.14.0"
+  }
+}
